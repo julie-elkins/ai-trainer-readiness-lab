@@ -118,6 +118,8 @@ flowchart TB
 - [Pilot protocol](docs/pilot-protocol.md)
 - [Pilot summary](templates/pilot-summary.md)
 - [Trainer subject-matter readiness checklist](templates/trainer-readiness-checklist.md)
+- [Optional ChatGPT setup and official learning resources](docs/chatgpt-setup.md)
+- [Trainer resource-sharing guide](docs/trainer-resource-sharing.md)
 - one positive example;
 - one degraded example; and
 - one new synthetic practice request.
@@ -147,14 +149,24 @@ the lesson. These are starting points, not a required curriculum.
 
 **OpenAI**
 
-- [AI Fundamentals](https://openai.com/academy/ai-fundamentals/) — broad
+- [ChatGPT setup](docs/chatgpt-setup.md) — optional installation, account,
+  safety, fallback, and practice guidance.
+- [Getting started with ChatGPT](https://openai.com/academy/getting-started) —
+  first conversations and practical starting points.
+- [Using ChatGPT](https://openai.com/academy/using-chatgpt/) — prompting,
+  files, and repeatable workflows.
+- [AI fundamentals](https://openai.com/academy/ai-fundamentals/) — broad
   concepts and responsible-use foundations.
-- [Building with AI](https://openai.com/academy/building-with-ai/) — practical
-  application patterns.
-- [Evaluate AI Applications](https://academy.openai.com/public/courses/evaluate-ai-applications-pxds7)
+- [Building with AI](https://openai.com/academy/building-with-ai/) — tools,
+  techniques, and patterns for building AI systems.
+- [Evaluate AI applications](https://academy.openai.com/public/courses/evaluate-ai-applications-pxds7)
   — evaluation concepts and practice.
-- [Prompting guide](https://platform.openai.com/docs/guides/prompting) —
-  technical reference for instruction design.
+- [Writing with ChatGPT](https://openai.com/academy/writing) — drafting,
+  revising, and adapting content for an audience.
+- [ChatGPT for education](https://openai.com/academy/chatgpt-for-education/) —
+  learning, teaching, and curriculum-related use cases.
+- [OpenAI Academy](https://openai.com/academy/) — current courses, guides, and
+  learning tracks.
 - [Codex changelog](https://developers.openai.com/codex/changelog?type=general)
   — product-change review before a Codex lesson.
 

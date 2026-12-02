@@ -40,6 +40,8 @@ signposts, and color cues carry consistent meanings.
 5. [Pilot protocol](docs/pilot-protocol.md)
 6. [Pilot summary](templates/pilot-summary.md)
 7. [Trainer subject-matter readiness checklist](templates/trainer-readiness-checklist.md)
+8. [Optional ChatGPT setup and official learning resources](docs/chatgpt-setup.md)
+9. [Trainer resource-sharing guide](docs/trainer-resource-sharing.md)
 
 Run the contract check from the repository root:
 
@@ -109,6 +111,7 @@ prerequisites. The [complete learning map](GUIDE.md#-first-party-learning-map)
 explains how to choose only the sources needed for a lesson.
 
 - [OpenAI Academy](https://openai.com/academy)
+- [ChatGPT setup for the optional practice path](docs/chatgpt-setup.md)
 - [Anthropic Academy](https://www.anthropic.com/learn)
 - [Llama Learn](https://www.llama.com/learn/)
 - [OpenAI prompting guide](https://platform.openai.com/docs/guides/prompting)
