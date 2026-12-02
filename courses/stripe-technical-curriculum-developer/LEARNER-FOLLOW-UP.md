@@ -6,16 +6,21 @@ build or operate a production payment system.
 
 ## 🧭 Pattern to take forward
 
-**Transfer** means applying the idea to a new workflow rather than repeating
-the HarborCart example.
+This section taught how to continue testing a technical learning design after
+the main module.
 
-- **Model answers or examples** change how the system responds.
-- **Knowledge bases** change what information the system can access.
-- **Agents** change what the system can do by providing tools or actions.
-- **Guardrails** decide what inputs, outputs, and actions are allowed.
+The practical rule is: verify the source, inspect the learner evidence, revise
+the smallest weak part, and escalate unresolved product questions.
 
-When a technical learning result is weak, classify the issue as a response,
-information, action, or permission problem before changing the lesson.
+When a new learning result is weak, look for whether the problem is the task,
+source, practice path, evidence rule, or maintenance assumption.
+
+Do not assume that a polished module remains accurate after the product or
+documentation changes.
+
+✅ Try it on a new example:
+Which source, learner artifact, or failure case would you inspect first before
+changing a new technical lesson?
 
 ## 🏠 Take-home review: 20–30 minutes
 

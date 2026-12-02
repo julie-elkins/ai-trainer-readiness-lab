@@ -105,30 +105,35 @@ timing cue.>
 
 ## 🧭 Pattern to take forward
 
-End each major example or chapter with a short pattern learners can reuse in a
-new situation. **Transfer** means using the idea beyond the example that was
-shown.
+End each major section with a short, section-specific pattern learners can
+reuse in a new situation. **Transfer** means applying the lesson beyond the
+example that was shown.
 
-> **Model answers or examples change how the system responds. Knowledge bases
-> change what information it can access. Agents change what it can do.
-> Guardrails decide what inputs, outputs, and actions are allowed.**
+Do not copy one generic pattern into every section. The closing should
+summarize the concept, practical rule, evidence, and boundary that belong to
+that section.
 
-When a new behavior seems surprising, ask:
+```text
+🧭 Pattern to take forward
 
-- Is this a response problem?
-- Is this an information problem?
-- Is this an action or tool problem?
-- Is this a permission or policy problem?
+This section taught <specific concept or workflow> so the learner can
+<observable task or decision>.
 
-The answer should point to the next diagnostic step: improve the examples,
-verify or update the source material, inspect the tools and workflow, or review
-the guardrails.
+The practical rule is: <section-specific rule>.
+
+When you see <new situation related to this section>, look for <evidence>
+before you <decision or action>.
+
+Do not assume <important boundary>.
+
+✅ Try it on a new example:
+<section-specific transfer question>
+```
 
 ### ✅ Quick transfer check
 
-Ask the learner to name one unseen scenario and classify it as a response,
-information, action, or permission problem. Ask what evidence they would inspect
-next.
+Ask the learner to apply the section's specific rule to a new example and name
+the evidence or boundary that matters.
 
 ## 🧪 Hands-on lab
 
