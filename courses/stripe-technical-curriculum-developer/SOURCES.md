@@ -11,6 +11,13 @@ They are not a substitute for reviewing current documentation before delivery.
 | Checkout | [Build a payments page](https://docs.stripe.com/payments/checkout) | 2026-12-02 | hosted, embedded, and Elements payment-page options |
 | Webhooks | [Receive events in a webhook endpoint](https://docs.stripe.com/webhooks) | 2026-12-02 | asynchronous events, signature verification, retries, ordering, and fast response |
 
+## Official follow-up learning
+
+- [Stripe Training & Certification](https://www.stripe.training/) — optional
+  role-based and product-focused learning for continued development.
+- [Stripe Docs](https://docs.stripe.com/) — the current first-party
+  documentation hub for reviewing product behavior and examples.
+
 ## Source-use rules
 
 - Use the current source page for product facts.

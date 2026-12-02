@@ -186,6 +186,13 @@ reference covers request and response conventions; Payment Intents covers
 payment lifecycle; Checkout covers a hosted or embedded payment-page path; and
 webhooks cover asynchronous event delivery and verification.
 
+For continued learning after this practice course, use
+[Stripe Training & Certification](https://www.stripe.training/) for optional
+role-based and product-focused learning, then return to the
+[Stripe Docs](https://docs.stripe.com/) to verify current product behavior and
+examples. These are follow-up resources, not prerequisites for completing the
+fictional HarborCart activity.
+
 After each delivery, complete the [trainer feedback and delivery
 review](TRAINER-FEEDBACK.md). Record what worked, what did not, what learners
 enjoyed, where delivery required improvisation, and whether the content still

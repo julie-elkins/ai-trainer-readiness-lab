@@ -36,7 +36,8 @@ evidence and maintenance plan a trainer needs.
 - a bounded hands-on lab;
 - assessment rubric and evidence record;
 - trainer timing, warm-up, tips, accessibility, and fallback;
-- official resource pack and student follow-up message;
+- official Stripe resource pack, [Stripe Training & Certification](https://www.stripe.training/),
+  and student follow-up message;
 - learner feedback, trainer feedback, ownership, and maintenance loop.
 
 ## Boundaries
