@@ -1,0 +1,269 @@
+# <Course or lab title>
+
+> **Authoring note:** Copy this file into a new course folder. Replace every
+> placeholder, remove this note, and keep the learner path readable without
+> requiring the learner to open every supporting file.
+
+## 🧭 Purpose
+
+<What this course or lab helps a learner do, and why the ability matters.>
+
+This course is <provider-neutral / product-specific / interview portfolio
+practice>. It is <official / independent and not endorsed by the named
+provider>.
+
+## 🎯 Audience and assumptions
+
+- **Primary learner:**
+- **Secondary learner, if any:**
+- **What the learner already knows:**
+- **What the learner does not need to know:**
+- **Available tools:**
+- **Time available:**
+- **Accessibility assumptions:**
+- **Material boundary:** use synthetic or approved public information only.
+
+## 🎓 Learning objectives
+
+By the end, the learner can:
+
+1. <observable behavior>
+2. <observable behavior>
+3. <observable behavior>
+
+The evidence of learning is <artifact, performance, explanation, or assessment>.
+Completion alone does not prove <transfer, production readiness, certification,
+or general expertise>.
+
+## 📘 Fundamentals
+
+Use this section for terms a newcomer needs and a senior learner may skim.
+Define each term inline and explain why it matters.
+
+- **<Term>:** <plain-language definition>. It matters here because <consequence>.
+- **<Term>:** <plain-language definition>. It matters here because <consequence>.
+- **<Term>:** <plain-language definition>. It matters here because <consequence>.
+
+## 🧭 Course map
+
+```mermaid
+flowchart LR
+    A["🎯 Audience<br/>and decision"] --> B["📘 Fundamentals"]
+    B --> C["👀 Positive + degraded<br/>demonstration"]
+    C --> D["🧪 Hands-on practice"]
+    D --> E["📝 Evidence + assessment"]
+    E --> F["🗣️ Teach-back or handoff"]
+    F --> G["🔄 Feedback + maintenance"]
+```
+
+### Visual legend
+
+- 🔵 Context, source, or observation
+- 🟠 Evidence, decision, or assessment
+- 🟢 Verified continuation or allowed action
+- 🔴 Stop, risk, missing evidence, or escalation
+- 🧭 Guidance or navigation
+- 🎯 Objective or decision
+- 🧪 Practice or experiment
+- 📝 Evidence or assessment
+- 💡 Practical tip
+- 📚 Learning resource
+- 🔄 Revision or maintenance
+
+Color and emoji are navigation cues. Always include text labels so the course
+does not depend on color or symbols.
+
+## 🔵 Scenario and boundaries
+
+<Describe the synthetic or public scenario. State what is in scope and what is
+out of scope.>
+
+### What this course proves
+
+- <bounded claim supported by the learner evidence>
+
+### What this course does not prove
+
+- <claim the activity cannot establish>
+- <production, certification, or real-world transfer boundary>
+
+## 👀 Demonstration
+
+### Positive example
+
+<Show the expected path and explain the evidence a learner should notice.>
+
+### 🔴 Deliberately degraded example
+
+<Show an attractive but flawed result. The learner should identify the first
+missing, unsupported, unsafe, or incomplete part.>
+
+### 💡 Trainer tip
+
+<A practical facilitation move, warm-up question, joke, misconception, or
+timing cue.>
+
+## 🧪 Hands-on lab
+
+### Starting state
+
+<What the learner receives before beginning.>
+
+### Fast first result
+
+<The first small artifact or decision the learner can produce.>
+
+### Learner task
+
+1. <step>
+2. <step>
+3. <step>
+
+### Evidence to inspect
+
+- <required field or behavior>
+- <required field or behavior>
+- <limitation or unknown the learner names>
+
+### Optional extension
+
+<A bounded next step for learners who want more depth.>
+
+### Troubleshooting
+
+1. <common problem and recovery>
+2. <common problem and recovery>
+
+## 📝 Assessment and feedback
+
+Use a small rubric that scores evidence, not polish.
+
+| Criterion | Not yet | Developing | Ready for this activity |
+| --- | --- | --- | --- |
+| <criterion> | <missing evidence> | <partial evidence> | <observable evidence> |
+| <criterion> | <missing evidence> | <partial evidence> | <observable evidence> |
+| <criterion> | <missing evidence> | <partial evidence> | <observable evidence> |
+
+The assessment supports <decision>. It is not a certification decision or a
+claim about general ability.
+
+Collect learner feedback separately from performance evidence. Ask what was
+clear, where the learner got stuck, what support helped, and what should change.
+
+## 🧭 Trainer handoff
+
+### Before delivery
+
+- Review the fundamentals and source pack.
+- Rehearse the positive and degraded examples.
+- Confirm the timing and fallback path.
+- Decide what questions require a subject-matter partner.
+
+### Suggested timing
+
+- **0–5 minutes:** warm up and name the real task.
+- **5–10 minutes:** explain the fundamentals and demonstrate both paths.
+- **10–25 minutes:** run the practice activity.
+- **25–30 minutes:** review evidence and close with a next action.
+
+Adjust the timing to the declared session length.
+
+### Optional warm-up
+
+> “What is one technical task you have seen explained differently by two
+> people?”
+
+Use a light question or brief joke only if it helps the audience enter the
+topic. The warm-up should not consume time needed for practice.
+
+### Accessibility and fallback
+
+- Provide a static version if product access, network access, or credentials
+  are unavailable.
+- Do not require color recognition; repeat all meaning in text.
+- Provide the source material in a readable document and a plain-text version.
+- Allow learners to respond by writing, speaking, or submitting an artifact.
+
+## 📚 Learning resources
+
+## 🔎 Search before authoring
+
+A **searchable authoring corpus** is a private or approved repository of
+previous lessons, labs, examples, rubrics, diagrams, source records, and
+trainer notes. Search it before creating new material so the team can reuse
+good work and avoid conflicting versions.
+
+1. Search your own approved authoring repository. Julie's private example is
+   the [Course Authoring Corpus](https://github.com/julie-elkins/course-authoring-corpus).
+2. Search the approved organization repository or learning-content library.
+3. Reuse only content cleared for the intended audience and distribution
+   boundary.
+4. Record the original source, owner, revision, license, and changes made.
+5. Re-check technical claims, accessibility, learner fit, and currentness
+   before publishing the adapted material.
+
+If no searchable corpus exists, create one with one Markdown file per lesson or
+teachable chunk, stable content identifiers, topic and audience metadata,
+source links, review status, and a clear private/public boundary.
+
+> [!CAUTION]
+> A private repository is still external storage. Never move private learner
+> records, unpublished exam content, credentials, private prompts, confidential
+> business information, or internal identifiers into a repository unless that
+> storage and audience are explicitly approved.
+
+### Required source pack
+
+| Source | Link or file | Accessed | Supports |
+| --- | --- | --- | --- |
+| Official overview |  |  |  |
+| Technical reference |  |  |  |
+| Limitations or safety |  |  |  |
+| Change log |  |  |  |
+
+### Further learning
+
+- <official course or academy>
+- <official documentation>
+- <community or open-source reference, clearly labeled non-authoritative>
+
+### Trainer sharing message
+
+> Continue learning with the official resources linked in this course. Start
+> with <resource>, then practice <bounded activity>. Bring questions or
+> unclear results to the trainer rather than treating an unverified answer as
+> a final source of truth.
+
+## 🔄 Feedback, maintenance, and ownership
+
+- **Content owner:**
+- **Technical reviewer:**
+- **Trainer owner:**
+- **Feedback channel:**
+- **Review trigger:** <product change, lab failure, learner feedback, or date>
+- **Next review date:**
+
+When a source changes, check the fundamentals, demonstration, lab instructions,
+expected output, assessment, trainer handoff, and resource links together.
+Record the change in a revision log.
+
+## ✅ Completion checklist
+
+- [ ] Audience and real task are explicit.
+- [ ] Assumptions and out-of-scope items are stated.
+- [ ] Fundamentals define the required vocabulary.
+- [ ] Learning objectives are observable.
+- [ ] Course map is included.
+- [ ] Positive and deliberately degraded examples are included.
+- [ ] Hands-on practice produces inspectable evidence.
+- [ ] Assessment distinguishes incomplete work from ready work.
+- [ ] Trainer timing, warm-up, tips, and troubleshooting are included.
+- [ ] Accessibility and static fallback are included.
+- [ ] Official resources and access dates are recorded.
+- [ ] Existing course-authoring material was searched before creating new
+  content, or the reason it was not searched is recorded.
+- [ ] Reused content has attribution, owner, revision, license, and
+  revalidation notes.
+- [ ] Feedback, ownership, and maintenance triggers are named.
+- [ ] No private, confidential, credential, or unpublished material is present.
+

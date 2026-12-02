@@ -42,6 +42,9 @@ signposts, and color cues carry consistent meanings.
 7. [Trainer subject-matter readiness checklist](templates/trainer-readiness-checklist.md)
 8. [Optional ChatGPT setup and official learning resources](docs/chatgpt-setup.md)
 9. [Trainer resource-sharing guide](docs/trainer-resource-sharing.md)
+10. [Reusable course and lab template](templates/COURSE-LAB-TEMPLATE.md)
+11. [Course and lab release checklist](templates/COURSE-LAB-CHECKLIST.md)
+12. [Stripe Technical Curriculum Developer practice course](courses/stripe-technical-curriculum-developer/README.md)
 
 Run the contract check from the repository root:
 
@@ -55,6 +58,30 @@ the course text.
 
 The required path is offline and synthetic. A live model, a product account,
 network access, and provider credentials are not required.
+
+## Reusable course and lab template
+
+The [course and lab template](templates/COURSE-LAB-TEMPLATE.md) captures the
+recurring structure used across Julie's courses: fundamentals, emoji and text
+signposts, a positive and deliberately degraded example, a hands-on activity,
+assessment evidence, trainer handoff, tips, accessibility, official learning
+resources, student follow-up, feedback, and maintenance.
+
+Use the [release checklist](templates/COURSE-LAB-CHECKLIST.md) before sharing a
+new course or lab. The template is an authoring starting point; it does not
+replace technical review, learner feedback, or current documentation checks.
+
+The [Stripe practice course](courses/stripe-technical-curriculum-developer/README.md)
+is the first example built from this template. It is an independent portfolio
+project and is not official Stripe training.
+
+Before starting a new course, search an approved **authoring corpus**, meaning
+a searchable repository of prior lessons, labs, rubrics, diagrams, source
+records, and trainer notes. Julie's private example is the
+[Course Authoring Corpus](https://github.com/julie-elkins/course-authoring-corpus).
+Trainers should also search the approved organization repository or
+learning-content library, reuse only cleared material, and record the source,
+owner, revision, license, and changes.
 
 ## The capstone
 

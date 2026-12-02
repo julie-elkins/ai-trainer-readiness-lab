@@ -142,6 +142,30 @@ Use this sequence:
 6. decide whether you are ready, ready only within a stated boundary, or not
    ready yet.
 
+## 🔎 Search before authoring
+
+A **searchable authoring corpus** is a private or approved repository of
+previous lessons, labs, examples, rubrics, diagrams, source records, and
+trainer notes. Search it before creating new material so trainers can reuse
+good work and avoid conflicting versions.
+
+Start with the [Course Authoring
+Corpus](https://github.com/julie-elkins/course-authoring-corpus) if you have
+approved access, then check the approved organization repository or
+learning-content library. Reuse only material cleared for the intended
+audience. Record the original source, owner, revision, license, and changes,
+then re-check technical accuracy, accessibility, learner fit, and currentness.
+
+If no searchable corpus exists, create one with one Markdown file per lesson or
+teachable chunk, stable identifiers, topic and audience metadata, source links,
+review status, and an explicit private/public boundary.
+
+> [!CAUTION]
+> A private repository is still external storage. Never move private learner
+> records, unpublished exam content, credentials, private prompts, confidential
+> business information, or internal identifiers into a repository unless that
+> storage and audience are explicitly approved.
+
 ### 📚 First-party learning map
 
 Use one foundation resource, then the technical and safety material needed for
