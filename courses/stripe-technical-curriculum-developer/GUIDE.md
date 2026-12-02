@@ -137,6 +137,28 @@ learning decision?”
 > commands without explaining the state transition or the evidence of success,
 > the activity is testing transcription rather than technical understanding.
 
+## 🧭 Pattern to take forward
+
+When a new technical workflow behaves unexpectedly, classify the problem
+before choosing a curriculum change. **Transfer** means applying this pattern
+to a new workflow rather than repeating the HarborCart example.
+
+- **Model answers or examples** change how the system responds.
+- **Knowledge bases** change what information the system can access.
+- **Agents** change what the system can do by providing tools or actions.
+- **Guardrails** decide what inputs, outputs, and actions are allowed.
+
+For a new curriculum problem, ask whether the issue is about response,
+information, action, or permission. That classification points to the next
+evidence to inspect: examples, source documentation, tools and workflow, or
+policy and access controls.
+
+### ✅ Quick transfer check
+
+Name a new API-learning scenario and identify the layer that needs attention.
+Then name the evidence a curriculum developer would inspect before changing the
+lesson.
+
 ## 🧪 Hands-on outcome
 
 Complete the [module-design lab](lab/README.md). The learner produces:
@@ -192,6 +214,14 @@ role-based and product-focused learning, then return to the
 [Stripe Docs](https://docs.stripe.com/) to verify current product behavior and
 examples. These are follow-up resources, not prerequisites for completing the
 fictional HarborCart activity.
+
+## 🧭 After-training learner package
+
+Use [LEARNER-FOLLOW-UP.md](LEARNER-FOLLOW-UP.md) after the module. It gives the
+learner a 20–30 minute review using a low-risk API-design scenario, a
+troubleshooting path, a Stripe reference checklist, and an optional study
+session. The package extends practice without claiming that the learner is
+ready to build or operate a production payment system.
 
 After each delivery, complete the [trainer feedback and delivery
 review](TRAINER-FEEDBACK.md). Record what worked, what did not, what learners

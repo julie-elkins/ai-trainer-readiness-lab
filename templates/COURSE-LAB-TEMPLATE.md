@@ -103,6 +103,33 @@ missing, unsupported, unsafe, or incomplete part.>
 <A practical facilitation move, warm-up question, joke, misconception, or
 timing cue.>
 
+## 🧭 Pattern to take forward
+
+End each major example or chapter with a short pattern learners can reuse in a
+new situation. **Transfer** means using the idea beyond the example that was
+shown.
+
+> **Model answers or examples change how the system responds. Knowledge bases
+> change what information it can access. Agents change what it can do.
+> Guardrails decide what inputs, outputs, and actions are allowed.**
+
+When a new behavior seems surprising, ask:
+
+- Is this a response problem?
+- Is this an information problem?
+- Is this an action or tool problem?
+- Is this a permission or policy problem?
+
+The answer should point to the next diagnostic step: improve the examples,
+verify or update the source material, inspect the tools and workflow, or review
+the guardrails.
+
+### ✅ Quick transfer check
+
+Ask the learner to name one unseen scenario and classify it as a response,
+information, action, or permission problem. Ask what evidence they would inspect
+next.
+
 ## 🧪 Hands-on lab
 
 ### Starting state
@@ -237,6 +264,24 @@ source links, review status, and a clear private/public boundary.
 > unclear results to the trainer rather than treating an unverified answer as
 > a final source of truth.
 
+## 🧭 After-training learner package
+
+Give learners a small follow-up package rather than assuming the live session
+is enough. The package should include:
+
+- a 20–30 minute take-home review;
+- a one-page troubleshooting path for common real-world problems;
+- a reference sheet with key terms, approved sources, boundaries, and the
+  current course version; and
+- an optional 20–30 minute study session or office-hours agenda.
+
+The follow-up should use a synthetic or approved low-risk task. It should ask
+the learner to produce evidence, identify uncertainty, and name when to
+escalate. It should not ask learners to paste confidential data into an AI
+system or treat a generated answer as authoritative.
+
+Use [`learner-follow-up.md`](learner-follow-up.md) as the starting point.
+
 ## 🔄 Feedback, maintenance, and ownership
 
 - **Content owner:**
@@ -290,6 +335,8 @@ update decisions.
 - [ ] Trainer timing, warm-up, tips, and troubleshooting are included.
 - [ ] Accessibility and static fallback are included.
 - [ ] Official resources and access dates are recorded.
+- [ ] A post-training learner package includes review, troubleshooting,
+  references, and an optional study session.
 - [ ] Existing course-authoring material was searched before creating new
   content, or the reason it was not searched is recorded.
 - [ ] Reused content has attribution, owner, revision, license, and

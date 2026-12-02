@@ -22,6 +22,8 @@ technical-content design practice.
    delivery.
 7. Use the [content quality and currency checklist](../../templates/CONTENT-QUALITY-CHECKLIST.md)
    before delivery or after a source change.
+8. Use [LEARNER-FOLLOW-UP.md](LEARNER-FOLLOW-UP.md) for post-training review,
+   troubleshooting, and continued study.
 
 ## 🎯 Learner promise
 
@@ -40,6 +42,8 @@ evidence and maintenance plan a trainer needs.
 - trainer timing, warm-up, tips, accessibility, and fallback;
 - official Stripe resource pack, [Stripe Training & Certification](https://www.stripe.training/),
   and student follow-up message;
+- a reusable “pattern to take forward” closing and post-training learner
+  package;
 - learner feedback, trainer feedback, ownership, and maintenance loop.
 
 ## 🔗 Related authoring resources
