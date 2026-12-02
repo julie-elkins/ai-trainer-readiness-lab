@@ -186,6 +186,12 @@ reference covers request and response conventions; Payment Intents covers
 payment lifecycle; Checkout covers a hosted or embedded payment-page path; and
 webhooks cover asynchronous event delivery and verification.
 
+After each delivery, complete the [trainer feedback and delivery
+review](TRAINER-FEEDBACK.md). Record what worked, what did not, what learners
+enjoyed, where delivery required improvisation, and whether the content still
+matches the approved sources. Use the findings to choose the smallest next
+change and record it in the revision process.
+
 ## ⚠️ What this proves and does not prove
 
 This activity proves that the learner can design a bounded technical learning

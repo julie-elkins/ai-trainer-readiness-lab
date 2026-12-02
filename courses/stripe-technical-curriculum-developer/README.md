@@ -18,6 +18,8 @@ technical-content design practice.
 3. Complete the [hands-on lab](lab/README.md).
 4. Review the [trainer handoff](TRAINER-HANDOFF.md).
 5. Use [SOURCES.md](SOURCES.md) to verify the source pack before delivery.
+6. Use [trainer feedback and delivery review](TRAINER-FEEDBACK.md) after each
+   delivery.
 
 ## 🎯 Learner promise
 
@@ -35,7 +37,7 @@ evidence and maintenance plan a trainer needs.
 - assessment rubric and evidence record;
 - trainer timing, warm-up, tips, accessibility, and fallback;
 - official resource pack and student follow-up message;
-- feedback, ownership, and maintenance loop.
+- learner feedback, trainer feedback, ownership, and maintenance loop.
 
 ## Boundaries
 

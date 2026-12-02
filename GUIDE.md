@@ -114,6 +114,7 @@ flowchart TB
 - [Learner worksheet](templates/learner-worksheet.md)
 - [Facilitator scorecard](templates/facilitator-scorecard.md)
 - [Learner feedback](templates/learner-feedback.md)
+- [Trainer feedback and delivery review](templates/trainer-feedback.md)
 - [Workshop revision record](templates/workshop-revision-record.md)
 - [Pilot protocol](docs/pilot-protocol.md)
 - [Pilot summary](templates/pilot-summary.md)
@@ -354,6 +355,25 @@ format issues. Do not treat confidence ratings or positive comments as proof of
 learning. Compare the themes with the rubric and teach-back evidence, then
 record any change in the workshop revision record.
 
+### After delivery: 🧑‍🏫 Complete the trainer review
+
+The trainer should also complete the [trainer feedback and delivery
+review](templates/trainer-feedback.md). This captures delivery evidence that a
+learner survey cannot: whether the timing was realistic, where the trainer had
+to improvise, what learners enjoyed, whether the fallback worked, and whether
+the technical content still matches its approved sources.
+
+Keep four evidence types separate:
+
+- learner experience and accessibility feedback;
+- trainer observations about delivery;
+- learner artifacts, rubric results, and teach-back evidence; and
+- technical-source and currentness checks.
+
+Use repeated themes and concrete evidence to choose the smallest next change,
+then record that decision in the [workshop revision
+record](templates/workshop-revision-record.md).
+
 ## 🧪 Run a bounded pilot
 
 Before repeating the workshop, use the
@@ -451,6 +471,7 @@ The facilitator package is complete when:
 - one synthetic response has been used for facilitator calibration; and
 - the trainer subject-matter readiness checklist is complete for the lesson;
 - the learner feedback form is available;
+- the trainer feedback and delivery review is available;
 - one feedback theme has been considered; and
 - a bounded pilot has a protocol and summary template;
 - one revision is recorded with its reason.

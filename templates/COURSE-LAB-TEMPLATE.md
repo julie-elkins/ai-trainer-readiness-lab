@@ -149,6 +149,9 @@ claim about general ability.
 
 Collect learner feedback separately from performance evidence. Ask what was
 clear, where the learner got stuck, what support helped, and what should change.
+After delivery, complete the [trainer feedback and delivery review](trainer-feedback.md)
+to capture what worked for the trainer, what learners enjoyed, what failed in
+practice, and what needs an accuracy or maintenance check.
 
 ## 🧭 Trainer handoff
 
@@ -247,6 +250,11 @@ When a source changes, check the fundamentals, demonstration, lab instructions,
 expected output, assessment, trainer handoff, and resource links together.
 Record the change in a revision log.
 
+After every delivery, record trainer observations and proposed changes in the
+[trainer feedback and delivery review](trainer-feedback.md). Keep learner
+experience, trainer experience, performance evidence, and technical-source
+checks separate so a popular activity is not mistaken for a validated one.
+
 ## ✅ Completion checklist
 
 - [ ] Audience and real task are explicit.
@@ -265,5 +273,6 @@ Record the change in a revision log.
 - [ ] Reused content has attribution, owner, revision, license, and
   revalidation notes.
 - [ ] Feedback, ownership, and maintenance triggers are named.
+- [ ] A trainer feedback sheet and post-delivery review process are included.
 - [ ] No private, confidential, credential, or unpublished material is present.
 

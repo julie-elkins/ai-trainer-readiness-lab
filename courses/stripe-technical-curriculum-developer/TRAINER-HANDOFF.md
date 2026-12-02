@@ -115,8 +115,13 @@ cleared material with attribution and record the source, owner, revision,
 license, and changes. If the content is new, add it to the team's searchable
 corpus with topic, audience, source, and review-status metadata.
 
-Collect feedback using the shared [learner feedback template](../../templates/learner-feedback.md)
-and record changes in a revision record. Review the explanation, source pack,
-examples, lab, rubric, and handoff together when technical documentation
-changes.
+Collect learner feedback separately from trainer observations. After each
+delivery, complete the [trainer feedback and delivery
+review](TRAINER-FEEDBACK.md) to record what worked, what did not, what learners
+enjoyed, where delivery required improvisation, and whether the content still
+matches the approved sources.
+
+Use the feedback to choose the smallest next change and record it in a
+revision record. Review the explanation, source pack, examples, lab, rubric,
+and handoff together when technical documentation changes.
 

@@ -37,14 +37,15 @@ signposts, and color cues carry consistent meanings.
 2. [Facilitator scorecard](templates/facilitator-scorecard.md)
 3. [Workshop revision record](templates/workshop-revision-record.md)
 4. [Learner feedback](templates/learner-feedback.md)
-5. [Pilot protocol](docs/pilot-protocol.md)
-6. [Pilot summary](templates/pilot-summary.md)
-7. [Trainer subject-matter readiness checklist](templates/trainer-readiness-checklist.md)
-8. [Optional ChatGPT setup and official learning resources](docs/chatgpt-setup.md)
-9. [Trainer resource-sharing guide](docs/trainer-resource-sharing.md)
-10. [Reusable course and lab template](templates/COURSE-LAB-TEMPLATE.md)
-11. [Course and lab release checklist](templates/COURSE-LAB-CHECKLIST.md)
-12. [Stripe Technical Curriculum Developer practice course](courses/stripe-technical-curriculum-developer/README.md)
+5. [Trainer feedback and delivery review](templates/trainer-feedback.md)
+6. [Pilot protocol](docs/pilot-protocol.md)
+7. [Pilot summary](templates/pilot-summary.md)
+8. [Trainer subject-matter readiness checklist](templates/trainer-readiness-checklist.md)
+9. [Optional ChatGPT setup and official learning resources](docs/chatgpt-setup.md)
+10. [Trainer resource-sharing guide](docs/trainer-resource-sharing.md)
+11. [Reusable course and lab template](templates/COURSE-LAB-TEMPLATE.md)
+12. [Course and lab release checklist](templates/COURSE-LAB-CHECKLIST.md)
+13. [Stripe Technical Curriculum Developer practice course](courses/stripe-technical-curriculum-developer/README.md)
 
 Run the contract check from the repository root:
 
@@ -65,7 +66,8 @@ The [course and lab template](templates/COURSE-LAB-TEMPLATE.md) captures the
 recurring structure used across Julie's courses: fundamentals, emoji and text
 signposts, a positive and deliberately degraded example, a hands-on activity,
 assessment evidence, trainer handoff, tips, accessibility, official learning
-resources, student follow-up, feedback, and maintenance.
+resources, student follow-up, learner feedback, trainer feedback, and
+maintenance.
 
 Use the [release checklist](templates/COURSE-LAB-CHECKLIST.md) before sharing a
 new course or lab. The template is an authoring starting point; it does not
@@ -98,8 +100,9 @@ The capstone package must contain:
 6. a scoring rubric;
 7. a five-minute teach-back;
 8. a learner feedback form;
-9. a revision record based on observed learner evidence and feedback themes;
-10. a bounded pilot protocol and summary.
+9. a trainer feedback and delivery review;
+10. a revision record based on observed learner evidence and feedback themes;
+11. a bounded pilot protocol and summary.
 
 Another facilitator should be able to run the workshop without the author
 present.
