@@ -257,8 +257,9 @@ checks separate so a popular activity is not mistaken for a validated one.
 
 ### 📊 Optional feedback analysis workflow
 
-When feedback accumulates, use the local `$trainer-feedback-review` skill to
-review learner feedback, trainer reviews, pilot notes, and course evidence.
+When feedback accumulates, use the repository's
+[`$trainer-feedback-review` skill](../skills/trainer-feedback-review/SKILL.md)
+to review learner feedback, trainer reviews, pilot notes, and course evidence.
 Ask it to produce a de-identified report that maps repeated themes to course
 sections, ranks recommended updates, records evidence limitations, and creates
 a short team or lunch-and-learn summary.

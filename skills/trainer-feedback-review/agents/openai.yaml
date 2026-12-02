@@ -1,0 +1,7 @@
+interface:
+  display_name: "Trainer Feedback Review"
+  short_description: "Turn feedback into evidence-linked updates"
+  default_prompt: "Use $trainer-feedback-review to turn learner and trainer feedback into an evidence-linked course update report."
+
+policy:
+  allow_implicit_invocation: true

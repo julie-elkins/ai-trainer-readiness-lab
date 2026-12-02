@@ -102,9 +102,11 @@ version.
 
 ## 📊 Analyze feedback with the local skill
 
-Use the local `$trainer-feedback-review` skill when multiple learner or trainer
-reviews are available. Provide the course version, feedback files or approved
-survey export, rubric evidence, and source-check notes. Ask for:
+Use the repository's
+[`$trainer-feedback-review` skill](../../skills/trainer-feedback-review/SKILL.md)
+when multiple learner or trainer reviews are available. Provide the course
+version, feedback files or approved survey export, rubric evidence, and
+source-check notes. Ask for:
 
 - repeated themes and important outliers;
 - a map from each theme to a course file and section;

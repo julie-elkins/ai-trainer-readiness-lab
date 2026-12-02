@@ -46,6 +46,7 @@ signposts, and color cues carry consistent meanings.
 11. [Reusable course and lab template](templates/COURSE-LAB-TEMPLATE.md)
 12. [Course and lab release checklist](templates/COURSE-LAB-CHECKLIST.md)
 13. [Stripe Technical Curriculum Developer practice course](courses/stripe-technical-curriculum-developer/README.md)
+14. [Trainer feedback review skill](skills/trainer-feedback-review/SKILL.md)
 
 Run the contract check from the repository root:
 
