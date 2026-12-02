@@ -51,6 +51,8 @@ interviewers.
 - [ ] Official sources are included with access dates.
 - [ ] Non-authoritative sources are labeled.
 - [ ] Student follow-up resources are easy to share.
+- [ ] A post-training review, troubleshooting path, reference package, and
+  optional study session are included.
 - [ ] A content owner and technical reviewer are named.
 - [ ] A feedback channel and review trigger are named.
 - [ ] The full dependency path is checked: explanation, demo, lab,

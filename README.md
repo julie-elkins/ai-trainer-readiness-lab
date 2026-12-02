@@ -48,6 +48,7 @@ signposts, and color cues carry consistent meanings.
 13. [Stripe Technical Curriculum Developer practice course](courses/stripe-technical-curriculum-developer/README.md)
 14. [Trainer feedback review skill](skills/trainer-feedback-review/SKILL.md)
 15. [Content quality and currency checklist](templates/CONTENT-QUALITY-CHECKLIST.md)
+16. [Post-training learner follow-up package](templates/learner-follow-up.md)
 
 Run the contract check from the repository root:
 
