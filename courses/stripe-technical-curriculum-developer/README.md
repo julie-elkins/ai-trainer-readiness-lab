@@ -42,6 +42,19 @@ evidence and maintenance plan a trainer needs.
   and student follow-up message;
 - learner feedback, trainer feedback, ownership, and maintenance loop.
 
+## 🔗 Related authoring resources
+
+- [Course Authoring Corpus](https://github.com/julie-elkins/course-authoring-corpus)
+  — approved private reuse repository, if access is available.
+- [Course Corpus](https://github.com/julie-elkins/course-corpus) — searchable
+  public reuse index.
+- [AI Teaching Strategies](https://github.com/julie-elkins/ai-teaching-strategies)
+  — reusable instructional patterns.
+- [Driftwood](https://github.com/julie-elkins/driftwood) — documentation drift
+  detection.
+- [Evidence Ledger](https://github.com/julie-elkins/evidence-ledger) —
+  auditable evidence and provenance.
+
 ## Boundaries
 
 - Use the fictional HarborCart scenario only.
