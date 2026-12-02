@@ -121,6 +121,7 @@ flowchart TB
 - [Trainer subject-matter readiness checklist](templates/trainer-readiness-checklist.md)
 - [Optional ChatGPT setup and official learning resources](docs/chatgpt-setup.md)
 - [Trainer resource-sharing guide](docs/trainer-resource-sharing.md)
+- [Content quality and currency checklist](templates/CONTENT-QUALITY-CHECKLIST.md)
 - one positive example;
 - one degraded example; and
 - one new synthetic practice request.

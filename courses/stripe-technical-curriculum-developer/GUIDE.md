@@ -199,6 +199,11 @@ enjoyed, where delivery required improvisation, and whether the content still
 matches the approved sources. Use the findings to choose the smallest next
 change and record it in the revision process.
 
+Before delivery or after a source change, use the [content quality and
+currency checklist](../../templates/CONTENT-QUALITY-CHECKLIST.md) to review
+deprecated services, API terminology, links, accessibility, privacy, and the
+static lab path.
+
 ## ⚠️ What this proves and does not prove
 
 This activity proves that the learner can design a bounded technical learning

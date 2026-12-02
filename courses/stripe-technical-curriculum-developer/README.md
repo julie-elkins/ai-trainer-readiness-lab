@@ -20,6 +20,8 @@ technical-content design practice.
 5. Use [SOURCES.md](SOURCES.md) to verify the source pack before delivery.
 6. Use [trainer feedback and delivery review](TRAINER-FEEDBACK.md) after each
    delivery.
+7. Use the [content quality and currency checklist](../../templates/CONTENT-QUALITY-CHECKLIST.md)
+   before delivery or after a source change.
 
 ## 🎯 Learner promise
 

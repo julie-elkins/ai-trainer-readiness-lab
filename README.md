@@ -47,6 +47,7 @@ signposts, and color cues carry consistent meanings.
 12. [Course and lab release checklist](templates/COURSE-LAB-CHECKLIST.md)
 13. [Stripe Technical Curriculum Developer practice course](courses/stripe-technical-curriculum-developer/README.md)
 14. [Trainer feedback review skill](skills/trainer-feedback-review/SKILL.md)
+15. [Content quality and currency checklist](templates/CONTENT-QUALITY-CHECKLIST.md)
 
 Run the contract check from the repository root:
 
@@ -85,6 +86,22 @@ records, and trainer notes. Julie's private example is the
 Trainers should also search the approved organization repository or
 learning-content library, reuse only cleared material, and record the source,
 owner, revision, license, and changes.
+
+## Related reusable resources
+
+Use these resources selectively; they are references and examples, not hidden
+prerequisites for every course:
+
+- [Course Corpus](https://github.com/julie-elkins/course-corpus) — searchable
+  public reuse index.
+- [AI Teaching Strategies](https://github.com/julie-elkins/ai-teaching-strategies)
+  — reusable instructional patterns.
+- [Driftwood](https://github.com/julie-elkins/driftwood) — documentation drift
+  detection.
+- [Evidence Ledger](https://github.com/julie-elkins/evidence-ledger) —
+  auditable evidence and provenance.
+- [LLM Evaluation Validity](https://github.com/julie-elkins/llm-eval-validity)
+  — evaluation validity examples for advanced evaluation courses.
 
 ## The capstone
 

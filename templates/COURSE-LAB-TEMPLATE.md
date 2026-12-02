@@ -269,6 +269,14 @@ automatically. A human owner reviews the evidence, approves the smallest next
 change, and records the decision in the revision log. A later version could run
 as a GitHub Actions workflow when new de-identified feedback is added.
 
+### 🔍 Content quality and currency
+
+Use the [content quality and currency checklist](CONTENT-QUALITY-CHECKLIST.md)
+before delivery, after a source or product change, and when feedback suggests
+that a service, example, or instruction may be stale. It covers deprecation
+review, links, accessibility, privacy, lab smoke tests, and evidence-backed
+update decisions.
+
 ## ✅ Completion checklist
 
 - [ ] Audience and real task are explicit.
@@ -289,5 +297,7 @@ as a GitHub Actions workflow when new de-identified feedback is added.
 - [ ] Feedback, ownership, and maintenance triggers are named.
 - [ ] A trainer feedback sheet and post-delivery review process are included.
 - [ ] A feedback analysis and human-approval workflow is documented.
+- [ ] Content currency, deprecation, accessibility, and release checks are
+  documented.
 - [ ] No private, confidential, credential, or unpublished material is present.
 
