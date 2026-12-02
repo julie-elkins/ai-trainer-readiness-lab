@@ -6,16 +6,20 @@ course.
 
 ## 🧭 Pattern to take forward
 
-**Transfer** means using the idea in a new situation, not only repeating the
-example from class.
+This section taught how to continue practicing after the live session without
+turning an uncertain result into a trusted answer.
 
-- **Model answers or examples** change how the system responds.
-- **Knowledge bases** change what information the system can access.
-- **Agents** change what the system can do by giving it tools or actions.
-- **Guardrails** decide what inputs, outputs, and actions are allowed.
+The practical rule is: review the task, diagnose the evidence, recover with one
+bounded change, and escalate when the issue is outside the learner's authority.
 
-When a new AI behavior seems surprising, classify it as a response,
-information, action, or permission problem before choosing a fix.
+When a new problem appears, look for the smallest missing piece of evidence
+before changing the whole workflow.
+
+Do not assume that a successful output means the workflow is safe or complete.
+
+✅ Try it on a new example:
+What would you review first, what evidence would you inspect, and when would
+you stop and ask an authorized person?
 
 ## 🏠 Take-home review: 20–30 minutes
 

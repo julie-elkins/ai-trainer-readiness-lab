@@ -104,6 +104,23 @@ The module does not teach tax, disputes, fraud rules, production deployment,
 or live payment processing. Those topics may be named as follow-on learning,
 but they are not hidden prerequisites.
 
+## 🧭 Pattern to take forward: design the learner decision
+
+This section taught that a technical module begins with a learner task and a
+failure cost, not with a list of product features.
+
+The practical rule is: define what the learner must decide or do before
+choosing the concepts, examples, and activities.
+
+When you see a request to “teach the API,” look for the intended learner,
+observable task, prerequisites, and consequence of getting the task wrong.
+
+Do not assume that covering more endpoints makes the module more useful.
+
+✅ Try it on a new example:
+What should a learner be able to do after a lesson on a different Stripe
+workflow?
+
 ## 👀 Demonstration
 
 ### Positive example
@@ -137,27 +154,23 @@ learning decision?”
 > commands without explaining the state transition or the evidence of success,
 > the activity is testing transcription rather than technical understanding.
 
-## 🧭 Pattern to take forward
+## 🧭 Pattern to take forward: teach behavior, not vocabulary
 
-When a new technical workflow behaves unexpectedly, classify the problem
-before choosing a curriculum change. **Transfer** means applying this pattern
-to a new workflow rather than repeating the HarborCart example.
+This section taught how to distinguish a learner-ready technical example from
+a feature list or copy-and-paste exercise.
 
-- **Model answers or examples** change how the system responds.
-- **Knowledge bases** change what information the system can access.
-- **Agents** change what the system can do by providing tools or actions.
-- **Guardrails** decide what inputs, outputs, and actions are allowed.
+The practical rule is: every technical term should help the learner perform a
+task, interpret a system state, or recover from a failure.
 
-For a new curriculum problem, ask whether the issue is about response,
-information, action, or permission. That classification points to the next
-evidence to inspect: examples, source documentation, tools and workflow, or
-policy and access controls.
+When you review a new example, look for the learner action, expected evidence,
+and failure case—not only whether the terminology is correct.
 
-### ✅ Quick transfer check
+Do not assume that a technically accurate explanation is automatically
+teachable.
 
-Name a new API-learning scenario and identify the layer that needs attention.
-Then name the evidence a curriculum developer would inspect before changing the
-lesson.
+✅ Try it on a new example:
+Which technical term in a new module would be meaningless unless the learner
+used it to make a decision?
 
 ## 🧪 Hands-on outcome
 
@@ -178,6 +191,24 @@ The learner is ready for this bounded activity when the artifact includes all
 eight components and the degraded example identifies a concrete missing
 evidence or unsafe assumption. A polished document with missing evidence is
 not ready.
+
+## 🧭 Pattern to take forward: make learning inspectable
+
+This section taught that a completed document or lab is not enough evidence
+that learning occurred.
+
+The practical rule is: define the artifact, behavior, or explanation that will
+show the learner can perform the intended task.
+
+When you design a new activity, look for a visible output, a clear threshold,
+and a meaningful failure condition.
+
+Do not assume completion, confidence, or polished writing proves technical
+understanding.
+
+✅ Try it on a new example:
+What would you inspect to decide whether a learner understands a different
+asynchronous workflow?
 
 ## 🔎 Search before authoring
 
@@ -233,6 +264,24 @@ Before delivery or after a source change, use the [content quality and
 currency checklist](../../templates/CONTENT-QUALITY-CHECKLIST.md) to review
 deprecated services, API terminology, links, accessibility, privacy, and the
 static lab path.
+
+## 🧭 Pattern to take forward: maintain the whole dependency path
+
+This section taught that technical curriculum is a maintained product rather
+than a one-time document.
+
+The practical rule is: when a source changes, review the explanation,
+demonstration, lab, assessment, handoff, and learner resources together.
+
+When you find a new documentation or API change, look for every learner-facing
+place where the old behavior or terminology appears.
+
+Do not assume that updating one paragraph keeps the learning experience
+accurate.
+
+✅ Try it on a new example:
+What would you check first if a source document changed the behavior of a
+workflow used in a learner lab?
 
 ## ⚠️ What this proves and does not prove
 
