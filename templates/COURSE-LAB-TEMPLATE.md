@@ -255,6 +255,19 @@ After every delivery, record trainer observations and proposed changes in the
 experience, trainer experience, performance evidence, and technical-source
 checks separate so a popular activity is not mistaken for a validated one.
 
+### 📊 Optional feedback analysis workflow
+
+When feedback accumulates, use the local `$trainer-feedback-review` skill to
+review learner feedback, trainer reviews, pilot notes, and course evidence.
+Ask it to produce a de-identified report that maps repeated themes to course
+sections, ranks recommended updates, records evidence limitations, and creates
+a short team or lunch-and-learn summary.
+
+The skill drafts recommendations but does not change course files
+automatically. A human owner reviews the evidence, approves the smallest next
+change, and records the decision in the revision log. A later version could run
+as a GitHub Actions workflow when new de-identified feedback is added.
+
 ## ✅ Completion checklist
 
 - [ ] Audience and real task are explicit.
@@ -274,5 +287,6 @@ checks separate so a popular activity is not mistaken for a validated one.
   revalidation notes.
 - [ ] Feedback, ownership, and maintenance triggers are named.
 - [ ] A trainer feedback sheet and post-delivery review process are included.
+- [ ] A feedback analysis and human-approval workflow is documented.
 - [ ] No private, confidential, credential, or unpublished material is present.
 

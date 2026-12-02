@@ -100,6 +100,24 @@ the change affects the technical source, explanation, lab, assessment, or
 handoff, review those dependencies together before publishing the next
 version.
 
+## 📊 Analyze feedback with the local skill
+
+Use the local `$trainer-feedback-review` skill when multiple learner or trainer
+reviews are available. Provide the course version, feedback files or approved
+survey export, rubric evidence, and source-check notes. Ask for:
+
+- repeated themes and important outliers;
+- a map from each theme to a course file and section;
+- ranked update recommendations with evidence and limitations;
+- a proposed smallest next change; and
+- a short team or lunch-and-learn summary.
+
+The skill produces a de-identified draft report and does not edit this course
+automatically. The content owner or technical reviewer must approve changes
+before they are applied and recorded in the revision process. A later version
+could run as a GitHub Actions workflow when new de-identified feedback is
+added.
+
 ## Evidence boundary
 
 Trainer feedback describes delivery conditions and improvement opportunities.
