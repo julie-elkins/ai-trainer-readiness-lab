@@ -10,6 +10,8 @@ interviewers.
 - [ ] Assumptions are visible.
 - [ ] The learning objective describes an observable behavior.
 - [ ] The course says what it proves and does not prove.
+- [ ] The required, access, extension, and application paths are explicit.
+- [ ] Each major section has a unique take-forward summary and exit check.
 
 ## 📘 Fundamentals
 

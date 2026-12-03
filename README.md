@@ -66,11 +66,11 @@ network access, and provider credentials are not required.
 ## Reusable course and lab template
 
 The [course and lab template](templates/COURSE-LAB-TEMPLATE.md) captures the
-recurring structure used across Julie's courses: fundamentals, emoji and text
-signposts, a positive and deliberately degraded example, a hands-on activity,
-assessment evidence, trainer handoff, tips, accessibility, official learning
-resources, student follow-up, learner feedback, trainer feedback, and
-maintenance.
+recurring structure used across Julie's courses: fundamentals, explicit core,
+access, extension, and application paths, emoji and text signposts, a positive
+and deliberately degraded example, a hands-on activity, assessment evidence,
+trainer handoff, tips, accessibility, official learning resources, student
+follow-up, learner feedback, trainer feedback, and maintenance.
 
 Use the [release checklist](templates/COURSE-LAB-CHECKLIST.md) before sharing a
 new course or lab. The template is an authoring starting point; it does not
