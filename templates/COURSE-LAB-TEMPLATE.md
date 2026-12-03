@@ -56,6 +56,45 @@ flowchart LR
     F --> G["🔄 Feedback + maintenance"]
 ```
 
+## 🛣️ Learning paths
+
+A **learning path** is the learner's ordered route from a defined starting
+point to an observable outcome. Keep the route explicit so learners and
+trainers know what is required, what is optional, and what to do when access
+or confidence is limited.
+
+```mermaid
+flowchart LR
+    A["🎯 Core path<br/>required outcome"] --> B["🧪 Evidence<br/>at each stage"]
+    A --> C["🧰 Access path<br/>no-key or static fallback"]
+    A --> D["📚 Extension path<br/>optional depth"]
+    B --> E["🏠 Application path<br/>approved real or synthetic task"]
+    E --> F["📝 Final review<br/>boundary and next step"]
+```
+
+### Required path
+
+<Name the required sequence from prerequisites to the primary learning
+objective.>
+
+### Access path
+
+<Describe the no-key, static, offline, or otherwise lower-dependency route.>
+
+### Extension path
+
+<Describe optional technical depth, additional practice, source research, or
+troubleshooting.>
+
+### Application path
+
+<Describe the bounded post-training task, required evidence, and escalation
+boundary.>
+
+Each major section should produce something the learner can inspect, test,
+explain, or use. End each major section with its own “🧭 Pattern to take
+forward” and a short exit check.
+
 ### Visual legend
 
 - 🔵 Context, source, or observation
@@ -334,6 +373,8 @@ update decisions.
 - [ ] Fundamentals define the required vocabulary.
 - [ ] Learning objectives are observable.
 - [ ] Course map is included.
+- [ ] Required, access, extension, and application paths are named.
+- [ ] Each major section has a unique take-forward summary and exit check.
 - [ ] Positive and deliberately degraded examples are included.
 - [ ] Hands-on practice produces inspectable evidence.
 - [ ] Assessment distinguishes incomplete work from ready work.

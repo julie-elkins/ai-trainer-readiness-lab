@@ -38,6 +38,7 @@ evidence and maintenance plan a trainer needs.
 - emoji and text-based visual signposts;
 - positive and deliberately degraded examples;
 - a bounded hands-on lab;
+- required core, static access, extension, and post-training application paths;
 - assessment rubric and evidence record;
 - trainer timing, warm-up, tips, accessibility, and fallback;
 - official Stripe resource pack, [Stripe Training & Certification](https://www.stripe.training/),

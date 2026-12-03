@@ -83,6 +83,39 @@ flowchart LR
 - 📚 Resource
 - 🔄 Revision
 
+## 🛣️ Learning paths
+
+This course uses four routes:
+
+### Required core path
+
+Learners move from the design brief to fundamentals, source review, positive
+and degraded examples, the module-design lab, evidence review, trainer
+handoff, and maintenance planning. Each stage produces part of the final
+learner-ready module.
+
+### 🧰 Access path
+
+The course is fully static. Learners use the fictional HarborCart scenario,
+public Stripe documentation, and Markdown artifacts. No Stripe account, live
+credentials, network access, or payment transaction is required.
+
+### 📚 Extension path
+
+Learners who want more depth can compare the Stripe source pack with
+Stripe Training & Certification, research a related API workflow, or design an
+additional failure case. Extensions must remain bounded and source-backed.
+
+### 🏠 Application path
+
+After the course, the learner applies the design process to one fictional or
+approved low-risk technical workflow, verifies one claim against its source,
+and records one maintenance or subject-matter escalation trigger.
+
+The final artifact is a learning module with a measurable objective,
+fundamentals, practice, failure case, evidence rule, trainer handoff, and
+maintenance plan. It does not prove production payment-integration readiness.
+
 ## 🔵 Design brief
 
 HarborCart wants to teach a new backend developer how to reason about a
