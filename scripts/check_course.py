@@ -27,6 +27,7 @@ REQUIRED_FILES = (
     Path("templates/COURSE-LAB-TEMPLATE.md"),
     Path("templates/COURSE-LAB-CHECKLIST.md"),
     Path("templates/CONTENT-QUALITY-CHECKLIST.md"),
+    Path("docs/delayed-transfer-check.md"),
     Path("skills/trainer-feedback-review/SKILL.md"),
     Path("skills/trainer-feedback-review/references/report-schema.md"),
     Path("courses/stripe-technical-curriculum-developer/README.md"),
@@ -86,7 +87,15 @@ REQUIRED_PHRASES = {
         "Performance evidence",
         "Experience evidence",
         "Delivery evidence",
+        "delayed transfer check",
         "Interpretation boundary",
+    ),
+    Path("docs/delayed-transfer-check.md"): (
+        "30 days",
+        "90 days",
+        "not applicable",
+        "aggregate",
+        "does not establish",
     ),
     Path("templates/pilot-summary.md"): (
         "## Performance evidence",
