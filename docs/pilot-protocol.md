@@ -63,10 +63,16 @@ Use the comparison to choose one action:
 Record the decision in the
 [workshop revision record](../templates/workshop-revision-record.md).
 
+If the pilot has an approved follow-up channel, use the separate
+[delayed transfer check](delayed-transfer-check.md) at approximately 30 and 90
+days. Treat it as aggregate follow-up evidence, not as proof that the pilot
+caused later performance.
+
 ## Interpretation boundary
 
 Do not average feedback into a course score. Do not treat confidence change,
 positive comments, completion, or attendance as proof of learning. Do not
-generalize from one to three learners. The pilot identifies what to inspect
-next; it does not establish reliability, transfer, product quality, or
-credential validity.
+generalize from one to three learners. A delayed transfer check can add a later
+signal about reported practice, but it does not establish that the course
+caused the practice. The pilot identifies what to inspect next; it does not
+establish reliability, transfer, product quality, or credential validity.

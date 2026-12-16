@@ -49,6 +49,7 @@ signposts, and color cues carry consistent meanings.
 14. [Trainer feedback review skill](skills/trainer-feedback-review/SKILL.md)
 15. [Content quality and currency checklist](templates/CONTENT-QUALITY-CHECKLIST.md)
 16. [Post-training learner follow-up package](templates/learner-follow-up.md)
+17. [Delayed transfer check](docs/delayed-transfer-check.md)
 
 Run the contract check from the repository root:
 

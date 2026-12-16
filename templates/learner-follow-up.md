@@ -104,6 +104,17 @@ The trainer should record repeated questions and unresolved issues in the
 feedback process, not solve them by changing the learner's evidence after the
 fact.
 
+## 🔄 Optional delayed transfer check
+
+A **delayed transfer check** asks whether a learner applied the workflow after
+the session. It is separate from confidence and attendance, and it does not
+prove that the course caused a later work outcome.
+
+Use the [delayed transfer check protocol](../docs/delayed-transfer-check.md)
+at approximately 30 and 90 days when an approved follow-up channel exists.
+Record aggregate themes only. If there was no suitable opportunity to practice,
+record **not applicable** rather than treating non-use as failure.
+
 ## 🔐 Safety boundary
 
 Use synthetic or approved low-risk information. Never paste credentials,
